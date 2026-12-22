@@ -109,7 +109,7 @@ Individual events and webhooks the provider emits.
 
 Model Context Protocol servers that expose the API to agents.
 
-- [bendigo-and-adelaide-bank-products](https://apis.io/servers/bendigo-and-adelaide-bank/bendigo-and-adelaide-bank-products/)
+- [Bendigo and Adelaide Bank MCP (candidate)](https://apis.io/servers/bendigo-and-adelaide-bank/bendigo-and-adelaide-bank-mcp-candidate/)
 
 #### Agentic access (1)
 
@@ -235,22 +235,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Security](https://www.bendigobank.com.au/security/)
 - [Terms of service](https://www.bendigobank.com.au/terms-of-use/)
 - [Privacy policy](https://www.bendigobank.com.au/privacy-policy/)
-- [GitHub](https://github.com/bendigoadelaide)
 
 ## API Evangelist rating
 
-**Kin Score 54.6** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 59.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 67.9 |
-| Contract quality | 69.1 |
+| Contract quality | 68.8 |
 | Contract governance | 35.6 |
-| Operational transparency | 76.3 |
-| Developer ergonomics | 55.4 |
-| Access clarity | 13.2 |
+| Operational transparency | 71.4 |
+| Developer ergonomics | 60.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 49.5** — agent-ready (gated down from agent-native)
+**Agent readiness 46.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -261,9 +260,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -275,8 +274,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 42.5** — Banking & Open Finance
+**Regulatory alignment 48.8** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bendigo-and-adelaide-bank/](https://apis.io/providers/bendigo-and-adelaide-bank/).
 
